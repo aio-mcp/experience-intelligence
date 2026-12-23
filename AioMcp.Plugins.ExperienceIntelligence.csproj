@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>AioMcp.Plugins.ExperienceIntelligence</RootNamespace>
+        <AssemblyName>AioMcp.Plugins.ExperienceIntelligence</AssemblyName>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageId>AioMcp.Plugins.ExperienceIntelligence</PackageId>
+        <Version>1.0.0</Version>
+        <Title>AIO Experience Intelligence</Title>
+        <Description>Experience Intelligence: design knowledge and practical guidance for LLM-driven UX, UI, visual design, interaction design, accessibility, internationalisation and platform-specific design work.</Description>
+        <Authors>aio-plugins</Authors>
+        <Company>aio-mcp</Company>
+        <Product>AIO Experience Intelligence</Product>
+        <PackageTags>aio;mcp;design;ux;ui;visual-design;interaction-design;accessibility;wcag;aria;i18n;design-systems;game-ui;hud;skills;knowledge</PackageTags>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Skills\Content\*.md" />
+        <EmbeddedResource Include="Skills\References\*.md" />
+        <EmbeddedResource Include="Skills\Patterns\*.md" />
+        <EmbeddedResource Include="Skills\AntiPatterns\*.md" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="aio.plugin.json" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="lib/net10.0" />
+        <None Include="README.md" Pack="true" PackagePath="\" Link="README.md" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="AIO.Sdk" />
+        <PackageReference Include="AIO.Sdk" Version="0.0.9" />
+    </ItemGroup>
+
+</Project>
